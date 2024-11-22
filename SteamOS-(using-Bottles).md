@@ -18,7 +18,7 @@ After it finishes creating, go to `Dependencies`.
 
 [[https://github.com/iBowie/Asset-Editor-Community/blob/main/wiki-images/bottles_6.png]]
 
-In `Dependencies`, find and install both `allfonts` and `dotnetdesktop8`.
+In `Dependencies`, find and install both `allfonts` and `dotnetcoredesktop8`.
 
 [[https://github.com/iBowie/Asset-Editor-Community/blob/main/wiki-images/bottles_7.png]]
 
