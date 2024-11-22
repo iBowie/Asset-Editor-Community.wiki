@@ -1,5 +1,3 @@
-# SteamOS (using Bottles)
-
 Open `Discover`, search for `Bottles`, install and launch it.
 
 [[https://github.com/iBowie/Asset-Editor-Community/blob/main/wiki-images/bottles_0.png]]
