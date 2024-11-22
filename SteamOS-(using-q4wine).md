@@ -1,5 +1,3 @@
-# SteamOS (using q4wine)
-
 Open `Discover`, search for `q4wine` and install and launch it.
 
 [[https://github.com/iBowie/Asset-Editor-Community/blob/main/wiki-images/q4wine_0.png]]
