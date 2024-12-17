@@ -1,5 +1,3 @@
-# Creating a quest
-
 Before creating a quest, you must understand that dialogues and quests are very intertwined and need each other to work properly.
 
 First of all, create a quest, which should be simple enough.
