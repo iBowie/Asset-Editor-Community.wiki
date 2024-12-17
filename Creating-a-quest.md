@@ -1,7 +1,26 @@
+## Creating a quest
+
+Before creating a quest, you must understand that dialogues and quests are very intertwined and need each other to work properly.
+
+First of all, create a quest, which should be simple enough.
+![image](https://github.com/user-attachments/assets/6f8ea4d2-22a0-407d-b37a-7b9dc8f85187)
+
+After that, we have to make a dialogue for the NPC, or you can incorporate these next steps into an existing dialogue of your NPC.
+
+### Give quest to player
+
+Let's start by making a response. It should have quest Guid or ID filled in for the quest window to appear. Optionally, it should also have another dialogue to lead into to prevent UI from not updating properly.
+
+![image](https://github.com/user-attachments/assets/466376ba-f87e-4329-8a5b-1312b81c111d)
+
+This response **SHOULD** have this condition **AND** this reward, otherwise it won't work.
+
+![image](https://github.com/user-attachments/assets/27f50976-7b0e-4c9c-b638-f42b4219dcf2)
+
 ## Repeatable quest
 
 To make a quest repeatable, you can do one of these actions (but don't do both):
 * Duplicate a quest completed condition (first one grants rewards, second one resets quest state to uncompleted state)
 ![BowieD Unturned AssetEditor_px0dENlGok](https://github.com/user-attachments/assets/afb71b7c-5b2d-4d9b-8c19-0c367d2cb186)
-* Add a flag reward that sets flag with the same ID as the quest to value False (for boolean), or 0 (for number)
+* Add a flag reward to a response that sets flag with the same ID as the quest to value False (for boolean), or 0 (for number)
 ![image](https://github.com/user-attachments/assets/a0068c25-ec6b-4eb5-8d5a-0ec2b2ba5f5e)
