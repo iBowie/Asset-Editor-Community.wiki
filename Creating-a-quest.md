@@ -17,7 +17,25 @@ This response **SHOULD** have this condition **AND** this reward, otherwise it w
 
 ![image](https://github.com/user-attachments/assets/27f50976-7b0e-4c9c-b638-f42b4219dcf2)
 
-## Repeatable quest
+### Remind player what to do
+
+![image](https://github.com/user-attachments/assets/a5f885d3-d9d9-4e67-86ae-0ef544914e7a)
+
+This one should not have quest as a preview.
+
+Create this condition.
+
+![image](https://github.com/user-attachments/assets/8d2b49b0-74aa-4813-8a64-69d768c58ae1)
+
+That's pretty much it.
+
+### Abandon quest via dialogue
+
+Do same steps as in ["Remind player what to do"](https://github.com/iBowie/Asset-Editor-Community/wiki/Creating-a-quest#remind-player-what-to-do), but set the "Advance quest status" to checked.
+
+![image](https://github.com/user-attachments/assets/7cdf1855-cdcf-4a6d-8eb8-c8f66ce73665)
+
+### Repeatable quest
 
 To make a quest repeatable, you can do one of these actions (but don't do both):
 * Duplicate a quest completed condition (first one grants rewards, second one resets quest state to uncompleted state)
