@@ -1,4 +1,4 @@
-- [Home](https://github.com/iBowie/Asset-Editor-Community/wiki/Home.md)
+- [Home](https://github.com/iBowie/Asset-Editor-Community/wiki)
 
 - NPCs
   - [Quests](https://github.com/iBowie/Asset-Editor-Community/wiki/Creating-a-quest)
