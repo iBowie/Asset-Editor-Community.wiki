@@ -35,6 +35,8 @@ Do same steps as in ["Remind player what to do"](https://github.com/iBowie/Asset
 
 ![image](https://github.com/user-attachments/assets/7cdf1855-cdcf-4a6d-8eb8-c8f66ce73665)
 
+![image](https://github.com/user-attachments/assets/e6b48728-a914-48eb-b03f-262382016383)
+
 ### Repeatable quest
 
 To make a quest repeatable, you can do one of these actions (but don't do both):
