@@ -1,4 +1,4 @@
-## Creating a quest
+# Creating a quest
 
 Before creating a quest, you must understand that dialogues and quests are very intertwined and need each other to work properly.
 
@@ -7,7 +7,7 @@ First of all, create a quest, which should be simple enough.
 
 After that, we have to make a dialogue for the NPC, or you can incorporate these next steps into an existing dialogue of your NPC.
 
-### Give quest to player
+## Give quest to player
 
 Let's start by making a response. It should have quest Guid or ID filled in for the quest window to appear. Optionally, it should also have another dialogue to lead into to prevent UI from not updating properly.
 
@@ -17,7 +17,7 @@ This response **SHOULD** have this condition **AND** this reward, otherwise it w
 
 ![image](https://github.com/user-attachments/assets/27f50976-7b0e-4c9c-b638-f42b4219dcf2)
 
-### Remind player what to do
+## Remind player what to do
 
 ![image](https://github.com/user-attachments/assets/a5f885d3-d9d9-4e67-86ae-0ef544914e7a)
 
@@ -29,7 +29,7 @@ Create this condition.
 
 That's pretty much it.
 
-### Abandon quest via dialogue
+## Abandon quest via dialogue
 
 Do same steps as in ["Remind player what to do"](https://github.com/iBowie/Asset-Editor-Community/wiki/Creating-a-quest#remind-player-what-to-do), but set the "Advance quest status" to checked.
 
@@ -37,7 +37,17 @@ Do same steps as in ["Remind player what to do"](https://github.com/iBowie/Asset
 
 ![image](https://github.com/user-attachments/assets/e6b48728-a914-48eb-b03f-262382016383)
 
-### Repeatable quest
+## Complete a quest
+
+![image](https://github.com/user-attachments/assets/aafe7240-fb60-4ab2-a39a-16882766e6ea)
+
+Add this condition to this response.
+
+![image](https://github.com/user-attachments/assets/e19d762b-e0b0-4eb5-a1d6-a9512b7c52ec)
+
+Also add a quest Guid or ID to the quest input field to make window with quest completion appear.
+
+## Repeatable quest
 
 To make a quest repeatable, you can do one of these actions (but don't do both):
 * Duplicate a quest completed condition (first one grants rewards, second one resets quest state to uncompleted state)
